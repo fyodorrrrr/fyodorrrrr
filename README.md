@@ -29,9 +29,10 @@ I enjoy building software that makes complex information easier to understand an
 
 ### Recognition
 
-- 🏆 Top 3, Regional Hackathon: DOST Hack4AProgress 2026 (Team Everforge)
+- 🏆 1st Runner Up, National Hackathon: Meralco IDOL Hackathon 2026 (Team CodeBearers)
+- 🏆 2nd Runner Up, Regional Hackathon: DOST Hack4AProgress 2026 (Team Everforge)
 - 🤖 ISITE AI Hackathon 2026: HexcorePH Labs · ISITE
 - 📊 Data Analytics Certification: Pearson VUE, 2026
-- 🧠 AI For Everyone: DeepLearning.AI · Coursera, 2026
+- 🧠 Google AI Essentials, 2026
 
 Open to opportunities, collaborations, and the occasional good conversation.
